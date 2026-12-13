@@ -1,0 +1,6 @@
+{
+  "name": "VIT Spark",
+  "description": "Campus dating app for VIT students with VIT mail ID verification, compatibility matching algorithm, and real-time chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
